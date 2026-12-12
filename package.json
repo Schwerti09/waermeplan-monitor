@@ -1,0 +1,12 @@
+{
+  "name": "waermeplan-monitor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pruefen": "node werkzeuge/pruefen.mjs",
+    "ausliefern": "node werkzeuge/ausliefern.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
